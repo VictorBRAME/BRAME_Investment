@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "base": "USD",
- "cash": 26.8,
+ "cash": 26.44,
  "positions": [
   {
    "ticker": "SER",
@@ -9,10 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 12.08,
+   "weight": 12.19,
    "avg_cost": 2.2153,
-   "price": 2.138,
-   "return_pct": -3.49
+   "price": 2.186,
+   "return_pct": -1.32
   },
   {
    "ticker": "VK",
@@ -20,10 +20,10 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.52,
+   "weight": 11.87,
    "avg_cost": 18.6703,
-   "price": 15.26,
-   "return_pct": -18.27
+   "price": 15.945,
+   "return_pct": -14.6
   },
   {
    "ticker": "RE4",
@@ -31,10 +31,10 @@
    "isin": "SG2F24986083",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.27,
+   "weight": 10.48,
    "avg_cost": 0.4566,
-   "price": 0.43,
-   "return_pct": -5.82
+   "price": 0.445,
+   "return_pct": -2.53
   },
   {
    "ticker": "QES",
@@ -42,10 +42,10 @@
    "isin": "SGXE54479022",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.26,
+   "weight": 10.04,
    "avg_cost": 0.6073,
-   "price": 0.625,
-   "return_pct": 2.92
+   "price": 0.62,
+   "return_pct": 2.1
   },
   {
    "ticker": "ENOG",
@@ -53,10 +53,10 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 10.05,
+   "weight": 10.03,
    "avg_cost": 7.085,
-   "price": 6.665,
-   "return_pct": -5.93
+   "price": 6.745,
+   "return_pct": -4.8
   },
   {
    "ticker": "MAU",
@@ -64,10 +64,10 @@
    "isin": "FR0000051070",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.84,
+   "weight": 9.81,
    "avg_cost": 7.0323,
-   "price": 6.615,
-   "return_pct": -5.93
+   "price": 6.685,
+   "return_pct": -4.94
   },
   {
    "ticker": "EC",
@@ -75,10 +75,10 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.18,
+   "weight": 9.14,
    "avg_cost": 229.5,
-   "price": 219.0,
-   "return_pct": -4.58
+   "price": 221.0,
+   "return_pct": -3.7
   }
  ]
 }

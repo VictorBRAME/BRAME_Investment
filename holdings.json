@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "base": "USD",
- "cash": 26.03,
+ "cash": 26.27,
  "positions": [
   {
    "ticker": "SER",
@@ -9,21 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 12.12,
+   "weight": 12.16,
    "avg_cost": 2.2153,
-   "price": 2.204,
-   "return_pct": -0.51
-  },
-  {
-   "ticker": "RE4",
-   "name": "Geo Energy Resources LTD",
-   "isin": "SG2F24986083",
-   "exchange": "SGX",
-   "currency": "SGD",
-   "weight": 11.61,
-   "avg_cost": 0.4566,
-   "price": 0.5,
-   "return_pct": 9.51
+   "price": 2.194,
+   "return_pct": -0.96
   },
   {
    "ticker": "VK",
@@ -31,10 +20,21 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.54,
+   "weight": 11.74,
    "avg_cost": 18.6703,
-   "price": 15.74,
-   "return_pct": -15.69
+   "price": 15.875,
+   "return_pct": -14.97
+  },
+  {
+   "ticker": "RE4",
+   "name": "Geo Energy Resources LTD",
+   "isin": "SG2F24986083",
+   "exchange": "SGX",
+   "currency": "SGD",
+   "weight": 11.5,
+   "avg_cost": 0.4566,
+   "price": 0.49,
+   "return_pct": 7.32
   },
   {
    "ticker": "QES",
@@ -42,7 +42,7 @@
    "isin": "SGXE54479022",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 9.98,
+   "weight": 10.08,
    "avg_cost": 0.6073,
    "price": 0.625,
    "return_pct": 2.92
@@ -53,10 +53,10 @@
    "isin": "FR0000051070",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.8,
+   "weight": 9.68,
    "avg_cost": 7.0323,
-   "price": 6.78,
-   "return_pct": -3.59
+   "price": 6.64,
+   "return_pct": -5.58
   },
   {
    "ticker": "ENOG",
@@ -64,10 +64,10 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 9.78,
+   "weight": 9.51,
    "avg_cost": 7.085,
-   "price": 6.665,
-   "return_pct": -5.93
+   "price": 6.435,
+   "return_pct": -9.17
   },
   {
    "ticker": "EC",
@@ -75,10 +75,10 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.14,
+   "weight": 9.06,
    "avg_cost": 229.5,
-   "price": 224.5,
-   "return_pct": -2.18
+   "price": 220.5,
+   "return_pct": -3.92
   }
  ]
 }

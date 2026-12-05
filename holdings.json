@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "base": "USD",
- "cash": 26.27,
+ "cash": 26.54,
  "positions": [
   {
    "ticker": "SER",
@@ -9,10 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 12.16,
+   "weight": 12.1,
    "avg_cost": 2.2153,
-   "price": 2.194,
-   "return_pct": -0.96
+   "price": 2.16,
+   "return_pct": -2.5
   },
   {
    "ticker": "VK",
@@ -20,10 +20,10 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.74,
+   "weight": 11.7,
    "avg_cost": 18.6703,
-   "price": 15.875,
-   "return_pct": -14.97
+   "price": 15.67,
+   "return_pct": -16.07
   },
   {
    "ticker": "RE4",
@@ -31,10 +31,10 @@
    "isin": "SG2F24986083",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 11.5,
+   "weight": 11.12,
    "avg_cost": 0.4566,
-   "price": 0.49,
-   "return_pct": 7.32
+   "price": 0.47,
+   "return_pct": 2.94
   },
   {
    "ticker": "QES",
@@ -42,7 +42,7 @@
    "isin": "SGXE54479022",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.08,
+   "weight": 10.17,
    "avg_cost": 0.6073,
    "price": 0.625,
    "return_pct": 2.92
@@ -53,10 +53,10 @@
    "isin": "FR0000051070",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.68,
+   "weight": 9.67,
    "avg_cost": 7.0323,
-   "price": 6.64,
-   "return_pct": -5.58
+   "price": 6.565,
+   "return_pct": -6.64
   },
   {
    "ticker": "ENOG",
@@ -64,10 +64,10 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 9.51,
+   "weight": 9.59,
    "avg_cost": 7.085,
-   "price": 6.435,
-   "return_pct": -9.17
+   "price": 6.425,
+   "return_pct": -9.32
   },
   {
    "ticker": "EC",
@@ -75,10 +75,10 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.06,
+   "weight": 9.11,
    "avg_cost": 229.5,
-   "price": 220.5,
-   "return_pct": -3.92
+   "price": 219.5,
+   "return_pct": -4.36
   }
  ]
 }

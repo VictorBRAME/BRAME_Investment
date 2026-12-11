@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "base": "USD",
- "cash": 19.14,
+ "cash": 19.07,
  "positions": [
   {
    "ticker": "SER",
@@ -9,10 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 12.29,
+   "weight": 12.38,
    "avg_cost": 2.2153,
-   "price": 2.188,
-   "return_pct": -1.23
+   "price": 2.212,
+   "return_pct": -0.15
   },
   {
    "ticker": "VK",
@@ -20,10 +20,10 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.75,
+   "weight": 12.07,
    "avg_cost": 18.6703,
-   "price": 15.655,
-   "return_pct": -16.15
+   "price": 16.145,
+   "return_pct": -13.53
   },
   {
    "ticker": "RE4",
@@ -31,10 +31,10 @@
    "isin": "SG2F24986083",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.92,
+   "weight": 10.51,
    "avg_cost": 0.4566,
-   "price": 0.46,
-   "return_pct": 0.75
+   "price": 0.445,
+   "return_pct": -2.53
   },
   {
    "ticker": "QES",
@@ -42,21 +42,10 @@
    "isin": "SGXE54479022",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.12,
+   "weight": 10.15,
    "avg_cost": 0.6073,
-   "price": 0.62,
-   "return_pct": 2.1
-  },
-  {
-   "ticker": "MAU",
-   "name": "Maurel et Prom",
-   "isin": "FR0000051070",
-   "exchange": "SBF",
-   "currency": "EUR",
-   "weight": 9.69,
-   "avg_cost": 7.0323,
-   "price": 6.55,
-   "return_pct": -6.86
+   "price": 0.625,
+   "return_pct": 2.92
   },
   {
    "ticker": "ENOG",
@@ -64,10 +53,21 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 9.63,
+   "weight": 9.83,
    "avg_cost": 7.085,
-   "price": 6.425,
-   "return_pct": -9.32
+   "price": 6.585,
+   "return_pct": -7.06
+  },
+  {
+   "ticker": "MAU",
+   "name": "Maurel et Prom",
+   "isin": "FR0000051070",
+   "exchange": "SBF",
+   "currency": "EUR",
+   "weight": 9.64,
+   "avg_cost": 7.0323,
+   "price": 6.54,
+   "return_pct": -7.0
   },
   {
    "ticker": "EC",
@@ -75,10 +75,10 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 8.9,
+   "weight": 8.93,
    "avg_cost": 229.5,
-   "price": 213.5,
-   "return_pct": -6.97
+   "price": 215.0,
+   "return_pct": -6.32
   },
   {
    "ticker": "BX4",
@@ -86,10 +86,10 @@
    "isin": "FR0010411884",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 7.56,
+   "weight": 7.42,
    "avg_cost": 0.6009,
-   "price": 0.6047,
-   "return_pct": 0.63
+   "price": 0.5955,
+   "return_pct": -0.9
   }
  ]
 }

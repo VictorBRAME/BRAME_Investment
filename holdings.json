@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "base": "USD",
- "cash": 19.06,
+ "cash": 19.63,
  "positions": [
   {
    "ticker": "SER",
@@ -9,10 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 12.42,
+   "weight": 11.96,
    "avg_cost": 2.2153,
-   "price": 2.218,
-   "return_pct": 0.12
+   "price": 2.074,
+   "return_pct": -6.38
   },
   {
    "ticker": "VK",
@@ -20,21 +20,10 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.95,
+   "weight": 11.75,
    "avg_cost": 18.6703,
-   "price": 16.0,
-   "return_pct": -14.3
-  },
-  {
-   "ticker": "RE4",
-   "name": "Geo Energy Resources LTD",
-   "isin": "SG2F24986083",
-   "exchange": "SGX",
-   "currency": "SGD",
-   "weight": 10.34,
-   "avg_cost": 0.4566,
-   "price": 0.435,
-   "return_pct": -4.72
+   "price": 15.25,
+   "return_pct": -18.32
   },
   {
    "ticker": "QES",
@@ -42,10 +31,21 @@
    "isin": "SGXE54479022",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.13,
+   "weight": 10.52,
    "avg_cost": 0.6073,
-   "price": 0.62,
-   "return_pct": 2.1
+   "price": 0.625,
+   "return_pct": 2.92
+  },
+  {
+   "ticker": "RE4",
+   "name": "Geo Energy Resources LTD",
+   "isin": "SG2F24986083",
+   "exchange": "SGX",
+   "currency": "SGD",
+   "weight": 10.16,
+   "avg_cost": 0.4566,
+   "price": 0.415,
+   "return_pct": -9.1
   },
   {
    "ticker": "ENOG",
@@ -53,10 +53,10 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 10.01,
+   "weight": 9.87,
    "avg_cost": 7.085,
-   "price": 6.7,
-   "return_pct": -5.43
+   "price": 6.415,
+   "return_pct": -9.46
   },
   {
    "ticker": "MAU",
@@ -64,10 +64,10 @@
    "isin": "FR0000051070",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.56,
+   "weight": 9.29,
    "avg_cost": 7.0323,
-   "price": 6.49,
-   "return_pct": -7.71
+   "price": 6.115,
+   "return_pct": -13.04
   },
   {
    "ticker": "EC",
@@ -75,10 +75,10 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 8.92,
+   "weight": 8.9,
    "avg_cost": 229.5,
-   "price": 215.0,
-   "return_pct": -6.32
+   "price": 208.0,
+   "return_pct": -9.37
   },
   {
    "ticker": "BX4",
@@ -86,10 +86,10 @@
    "isin": "FR0010411884",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 7.61,
+   "weight": 7.92,
    "avg_cost": 0.6009,
-   "price": 0.6115,
-   "return_pct": 1.76
+   "price": 0.6168,
+   "return_pct": 2.65
   }
  ]
 }

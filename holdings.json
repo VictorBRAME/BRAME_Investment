@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "base": "USD",
- "cash": 19.63,
+ "cash": 19.51,
  "positions": [
   {
    "ticker": "SER",
@@ -9,10 +9,10 @@
    "isin": "GB00B0CY5V57",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 11.96,
+   "weight": 12.26,
    "avg_cost": 2.2153,
-   "price": 2.074,
-   "return_pct": -6.38
+   "price": 2.148,
+   "return_pct": -3.04
   },
   {
    "ticker": "VK",
@@ -20,21 +20,10 @@
    "isin": "FR0013506730",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 11.75,
+   "weight": 11.53,
    "avg_cost": 18.6703,
-   "price": 15.25,
-   "return_pct": -18.32
-  },
-  {
-   "ticker": "QES",
-   "name": "China Sunsine Chemical Hldgs",
-   "isin": "SGXE54479022",
-   "exchange": "SGX",
-   "currency": "SGD",
-   "weight": 10.52,
-   "avg_cost": 0.6073,
-   "price": 0.625,
-   "return_pct": 2.92
+   "price": 15.075,
+   "return_pct": -19.26
   },
   {
    "ticker": "RE4",
@@ -42,10 +31,21 @@
    "isin": "SG2F24986083",
    "exchange": "SGX",
    "currency": "SGD",
-   "weight": 10.16,
+   "weight": 10.69,
    "avg_cost": 0.4566,
-   "price": 0.415,
-   "return_pct": -9.1
+   "price": 0.44,
+   "return_pct": -3.63
+  },
+  {
+   "ticker": "QES",
+   "name": "China Sunsine Chemical Hldgs",
+   "isin": "SGXE54479022",
+   "exchange": "SGX",
+   "currency": "SGD",
+   "weight": 10.27,
+   "avg_cost": 0.6073,
+   "price": 0.615,
+   "return_pct": 1.27
   },
   {
    "ticker": "ENOG",
@@ -53,10 +53,10 @@
    "isin": "GB00BG12Y042",
    "exchange": "LSE",
    "currency": "GBP",
-   "weight": 9.87,
+   "weight": 9.73,
    "avg_cost": 7.085,
-   "price": 6.415,
-   "return_pct": -9.46
+   "price": 6.395,
+   "return_pct": -9.74
   },
   {
    "ticker": "MAU",
@@ -64,10 +64,10 @@
    "isin": "FR0000051070",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 9.29,
+   "weight": 9.1,
    "avg_cost": 7.0323,
-   "price": 6.115,
-   "return_pct": -13.04
+   "price": 6.03,
+   "return_pct": -14.25
   },
   {
    "ticker": "EC",
@@ -75,7 +75,7 @@
    "isin": "GA0000121459",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 8.9,
+   "weight": 8.84,
    "avg_cost": 229.5,
    "price": 208.0,
    "return_pct": -9.37
@@ -86,10 +86,10 @@
    "isin": "FR0010411884",
    "exchange": "SBF",
    "currency": "EUR",
-   "weight": 7.92,
+   "weight": 8.07,
    "avg_cost": 0.6009,
-   "price": 0.6168,
-   "return_pct": 2.65
+   "price": 0.633,
+   "return_pct": 5.34
   }
  ]
 }
